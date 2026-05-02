@@ -1,0 +1,13 @@
+POST http://127.0.0.1:5000/api/voice-to-email
+Content-Type: multipart/form-data
+
+file=@Email.m4a
+POST http://127.0.0.1:5000/api/voice-to-email
+Content-Type: multipart/form-data; boundary=MyBoundary
+
+--MyBoundary
+Content-Disposition: form-data; name="file"; filename="Email.m4a"
+Content-Type: audio/m4a
+
+< ./Email.m4a
+--MyBoundary--
